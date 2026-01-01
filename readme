@@ -1,0 +1,18 @@
+# Student Management System in C
+
+A simple C project using structures and file handling.
+
+## Features
+- Add student details
+- View all students
+- Data stored in file
+
+## How to Run
+gcc student_management.c -o student
+./student
+
+## Concepts Used
+- Structures
+- File Handling
+- Functions
+- Switch Case
