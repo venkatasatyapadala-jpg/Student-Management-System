@@ -1,18 +1,73 @@
-# Student Management System in C
+# Student Management System in C 📚
 
-A simple C project using structures and file handling.
+A simple Student Management System developed in C that allows users to manage student records using structures and file handling.
 
-## Features
-- Add student details
-- View all students
-- Data stored in file
+## ✨ Features
+- Add new student records
+- View all student records
+- Store data in files
+- Menu-driven interface
+- Easy to use
 
-## How to Run
+## 🛠️ Technologies Used
+- C Programming
+- File Handling
+- Structures
+- Functions
+
+## 📁 Project Structure
+
+```
+Student-Management-System/
+├── student_management.c
+└── README.md
+```
+
+## 🚀 How to Run
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/venkatasatyapadala-jpg/Student-Management-System.git
+```
+
+2. Navigate to the project folder
+
+```bash
+cd Student-Management-System
+```
+
+3. Compile the program
+
+```bash
 gcc student_management.c -o student
-./student
+```
 
-## Concepts Used
+4. Run the executable
+
+```bash
+./student
+```
+
+> **Windows (MinGW):**
+```bash
+student.exe
+```
+
+## 📖 Concepts Used
 - Structures
 - File Handling
 - Functions
 - Switch Case
+- Arrays
+
+## 🔮 Future Improvements
+- Update Student Records
+- Delete Student Records
+- Search Student by ID
+- Student Attendance Module
+- Student Marks Management
+
+## 👨‍💻 Author
+
+**Satya**
